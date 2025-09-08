@@ -1,0 +1,116 @@
+Project Report
+Title: RESTful Bookstore API
+
+1. Introduction
+The RESTful Bookstore API is a backend system developed with Java Spring Boot that manages information about Books and Authors. It supports CRUD operations, along with pagination, sorting, and filtering.
+The application is backed by a MySQL database, tested via Postman, and documented with Swagger UI for easy usage.
+
+2. Objectives
+
+Build a RESTful API using Spring Boot.
+
+Store data in MySQL database.
+
+Provide CRUD endpoints for books and authors.
+
+Implement pagination, sorting, and filtering.
+
+Document endpoints using Swagger.
+
+Verify correctness via Postman.
+
+3. Tools & Technologies
+
+Language: Java 17
+
+Framework: Spring Boot (Spring Web, Spring Data JPA)
+
+Database: MySQL
+
+Documentation: Swagger (Springdoc OpenAPI)
+
+Testing Tool: Postman
+
+Build Tool: Maven
+
+4. System Design
+
+4.1 Architecture
+
+Controller Layer – REST endpoints.
+
+Service Layer – Business logic.
+
+Repository Layer – JPA repositories.
+
+Database Layer – MySQL persistence.
+
+
+4.2 Entities
+
+Book Entity
+
+id (Long)
+
+title (String)
+
+isbn (String)
+
+publishedDate (LocalDate)
+
+author (Author) (many-to-one relationship)
+
+
+Author Entity
+
+id (Long)
+
+name (String)
+
+bio (String
+
+5. Implementation
+
+CRUD for Books & Authors (GET, POST, PUT, DELETE)
+
+Pagination & Sorting using Pageable.
+
+Filtering (search by title/author name).
+
+Swagger UI at /swagger-ui.html.
+
+6. Testing
+
+Postman used for API testing.
+
+Sample endpoints:
+
+POST /api/authors – Create author.
+
+POST /api/books – Create book linked to author.
+
+GET /api/books?page=0&size=5&sort=title – Pagination + sorting.
+
+GET /api/books/search?title=Spring – Filtering
+
+7. Results
+
+Functional REST API running with MySQL.
+
+Swagger auto-doc generated.
+
+Postman tests validated CRUD operations.
+
+8. Conclusion
+
+This project shows how to build a scalable REST API using Spring Boot and MySQL. It can serve as a foundation for larger systems such as an e-commerce bookstore or digital library.
+9. Future Enhancements
+
+Authentication (JWT) and role-based security.
+
+Deploy API to Heroku/AWS.
+
+Integrate with React/Angular frontend.
+
+Add caching for performance.
+
